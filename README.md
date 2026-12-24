@@ -1,6 +1,6 @@
 # Smart Home Automation System
 
-Team: smart-home-system-team-01
+Team: smart-home-system-team-8
 Role: Team leader / owner (NiloyTheSpd)
 
 ## Configuration file
