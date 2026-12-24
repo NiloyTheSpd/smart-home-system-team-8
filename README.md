@@ -8,9 +8,9 @@ Role: Team leader / owner (NiloyTheSpd)
 
 ## Assignment (Question Set B)
 
-| Member | Branch | Required modification |
+| Member (name) | Branch | Required modification |
 |--------|--------|-----------------------|
-| 1 (Niloy - Leader) | lighting-update | Light Mode: Automatic |
+| 1 (Leader: Niloy) | lighting-update | Light Mode: Automatic |
 | 2 (Supravo) | temperature-update | Temperature Limit: 24 C |
 | 3 (Safwan) | security-update | Security Mode: Enabled |
 | 4 (Boranli) | energy-saving | Temperature Limit: 30 C |
