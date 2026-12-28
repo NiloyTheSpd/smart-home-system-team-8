@@ -1,0 +1,1 @@
+Lighting update: enable Automatic light mode for the smart home configuration.
